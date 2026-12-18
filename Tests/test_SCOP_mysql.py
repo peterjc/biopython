@@ -68,7 +68,7 @@ class AstralTests(unittest.TestCase):
         del astral
 
         # Load from the DB:
-        astral = Astral(scop=scop, dbhandle=conn)
+        astral = Astral(scop=scop, db_handle=conn)
         self.assertEqual(astral.getSeqBySid("d3sdha_"), "AAAAA")
 
 
